@@ -45,10 +45,10 @@ Practical guides for our iPhone, iPad, and Mac apps. Start with what you want to
 | **MoodTide** | Record a mood check-in and a short note, then revisit your entries on a calendar. | [View MoodTide](https://apps.apple.com/us/app/moodtide-mood-tracker-journal/id6760471295) |
 
 
-**Looking for Mac apps?** PromptKit, ImageTiny, and SpeedPlayer are listed in the developer’s Mac section on the App Store. Check the App Store compatibility section for each app. An iPhone or iPad app that can run on an Apple silicon Mac is not the same as a dedicated Mac release.
+**Looking for Mac apps?** [PresentCam](https://apps.apple.com/us/app/presentcam-pdf-video-maker/id6792493471) now has a native Mac edition for macOS 15 or later. PromptKit, ImageTiny, and SpeedPlayer are also listed in the developer’s Mac section on the App Store. Check each listing for compatibility and availability.
 
 
-## Three quick exercises
+## Quick exercises
 
 
 ### Practice a difficult passage with SpeedPlayer
@@ -61,6 +61,15 @@ Open your own practice video or audio recording. Mark A just before the difficul
 
 
 Draw two equal-sized bars and split each into six equal parts. Shade three parts in the first bar and two in the second. Put the shaded parts together to show five sixths. Then use FractionSolver to check how both denominators become six before adding. The two bars must represent the same-sized whole.
+
+
+### Record a two-page PDF explainer in PresentCam for Mac
+
+1. Import a two-page PDF you made yourself. For a practice run, put a square split into four equal parts on page one and `1/2 × 1/2 = 1/4` on page two.
+2. Set up the camera and microphone. Start recording, circle one part of the square, then turn the page and underline the result as you explain it.
+3. Trim any dead time, export an MP4, and play it outside the app. Check that both marks, the page turn, your camera, and your voice made it into the video.
+
+[Download PresentCam on the App Store](https://apps.apple.com/us/app/presentcam-pdf-video-maker/id6792493471).
 
 
 ### Choose PresentCam or PresentCast
