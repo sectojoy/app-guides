@@ -88,3 +88,5 @@ This project documents publicly released apps. App Store listings are the source
 
 - [Before uploading iPhone photos: a two-photo JPEG checklist](heic-to-jpeg-upload-checklist.md)
 - [「花」是 7 畫還是 8 畫？一起數數草字頭（繁體中文）](hanzistroke-hua-stroke-count-zh-tw.md)
+
+- [Yahoo!オークションの出品写真をMacで整える（日本語）](imagetiny-yahoo-auctions-photo-checklist-ja.md)
